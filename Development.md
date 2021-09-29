@@ -1,4 +1,4 @@
-## .NET Web Api
+## .NET Web Api - Part Two of the Tutorial
 
 As a reminder, .NET Web Api's use several different pieces to function.
 * Controllers: This deals with routing and with the help of ASP.NET help in performing and returning various data from HTTP endpoints.
@@ -10,3 +10,11 @@ To connect the DTOs and the Models, instead of doing it the long way and manuall
 ## Database information
 
 Another unique feature of this project that was new to me is the use of InMemory database creation through the use of basically a script that checks whether there's data in memory and creates it if there is none. The implementation for this is in the source code > Data > PrebDB.cs
+
+## Docker - Part Three of the Tutorial
+
+Docker requires a specific file to dockerize the app. The setup of this file is very specific and for this particular project is quite similar to the sample at this link: https://docs.docker.com/samples/dotnetcore/. The Docker commands used to starting, stopping, etc. are well described in the tutorial video this project closely follows.
+
+## Kubernetes - Part Three of the Tutorial
+
+Also known as K8S, has files written in .yaml format which are whitespace sensitive. If new to the technology as I am, it's best to check out the tutorial as it does an excellent job of explaining at least the minimum amount of knowledge required to use K8S, and clearly walks through the creation of required files.
