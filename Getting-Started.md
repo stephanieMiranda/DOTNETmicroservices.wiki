@@ -4,9 +4,17 @@
 
 This project requires VS Code, .NET 5, Docker Desktop running Kubernetes, a Docker Hub account, and Insomnia or Postman. All of these tools and accounts are free to create or obtain.
 
-Also, because I'm not on a Microsoft machine I had to apply some extensions to make adding NuGet packages easier, specifically NuGet Package Manager GUI v1.1.8.
+Also, because I'm not on a Microsoft machine I had to apply some extensions to make adding NuGet packages easier, specifically NuGet Package Manager GUI v1.1.8. Along with that extension, I added the Docker v1.17.0 to VSCode to make it easier to see when containers were running or stopped.
 
-Finally, I added the Docker v1.17.0 extension to VSCode to make it easier to see when containers were running or stopped.
+Finally, from Nuget we need the following packages:
+* AutoMapper.Extensions.Microsoft.DependencyInjection
+* Microsoft.EntityFrameworkCore
+* Microsoft.EntityFrameworkCore.SqlServer _ONLY IF USING WINDOWS OS_
+* Microsoft.EntityFrameworkCore.Design
+* Microsoft.EntityFrameworkCore.InMemory _THIS IS TO CREATE THE DB INTERNALLY TO BEGIN WITH_
+I also included, because as noted in the next section there were issues with the building, though I'm not sure it's necessary after updating the terminal:
+* Microsoft.AspNetCore.Mvc.NewtonsoftJson
+* Newtonsoft.Json
 
 ## Building
 
