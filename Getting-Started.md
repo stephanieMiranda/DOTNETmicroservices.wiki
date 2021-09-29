@@ -6,7 +6,7 @@ This project requires VS Code, .NET 5, Docker Desktop running Kubernetes, a Dock
 
 Also, because I'm not on a Microsoft machine I had to apply some extensions to make adding NuGet packages easier, specifically NuGet Package Manager GUI v1.1.8. Along with that extension, I added the Docker v1.17.0 to VSCode to make it easier to see when containers were running or stopped.
 
-Finally, from Nuget we need the following packages:
+Finally, the following packages are required. Utilizing the NuGet Package Manager GUI, packages are automatically added to the project's .csproj file:
 * AutoMapper.Extensions.Microsoft.DependencyInjection
 * Microsoft.EntityFrameworkCore
 * Microsoft.EntityFrameworkCore.SqlServer _ONLY IF USING WINDOWS OS_
@@ -18,7 +18,7 @@ I also included, because as noted in the next section there were issues with the
 
 ## Building
 
-My machine is running macOS Catalina, which uses zsh as it's default interactive shell. This is important to note because without this update timestamp signatures for .NET packages will not be accepted, NU3037 and/or NU3038 are errors I kept getting. See the following note from my Terminal that provides instructions on the update:
+My machine is running macOS Catalina, which uses zsh as its default interactive shell. This is important to note because without this update timestamp signatures for .NET packages will not be accepted, NU3037 and/or NU3038 are errors I kept getting. See the following note from my Terminal that provides instructions on the update:
 > "To update your account to use zsh, please run `chsh -s /bin/zsh`.
 For more details, please visit https://support.apple.com/kb/HT208050."
 
