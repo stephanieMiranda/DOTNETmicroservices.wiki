@@ -18,3 +18,9 @@ Docker requires a specific file to dockerize the app. The setup of this file is 
 ## Kubernetes - Part Three of the Tutorial
 
 Also known as K8S, has files written in .yaml format which are whitespace sensitive. If new to the technology as I am, it's best to check out the tutorial as it does an excellent job of explaining at least the minimum amount of knowledge required to use K8S, and clearly walks through the creation of required files.
+
+At this point, we created a second service and set up a simple local communication channel through the cluster IP (the second part of the depl files in the K8S branch). We've also set up an appsettings.Production.json file within PlatformService project that will direct Kubernetes where to look for the communication channel once deployed (because we'll have no control over the port number there).
+
+## Updating K8S - Part Four of the Tutorial
+
+After pushing and building the new Dockerized CommandService, we needed to restart the Kubernetes deployment. Once it's restarted there, we'll need to properly set up a proper API Gateway.
