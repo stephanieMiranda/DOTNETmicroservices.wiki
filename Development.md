@@ -19,7 +19,7 @@ Docker requires a specific file to dockerize the app. The setup of this file is 
 
 Also known as K8S, has files written in .yaml format which are whitespace sensitive. If new to the technology as I am, it's best to check out the tutorial as it does an excellent job of explaining at least the minimum amount of knowledge required to use K8S, and clearly walks through the creation of required files.
 
-At this point, we created a second service and set up a simple local communication channel through the cluster IP (the second part of the depl files in the K8S branch). We've also set up an appsettings.Production.json file within PlatformService project that will direct Kubernetes where to look for the communication channel once deployed (because we'll have no control over the port number there).
+At this point, we created a second service and set up a simple local communication channel through the cluster IP (the second part of the depl files in the K8S branch). We've also set up an appsettings.Production.json file within PlatformService project that will direct Kubernetes where to look for the communication channel once re-deployed (because we'll have no control over the port number there). **_For production you'd preferably extract these settings as opposed to completely re-deploying in this way._**
 
 ## Updating K8S - Part Four of the Tutorial
 
